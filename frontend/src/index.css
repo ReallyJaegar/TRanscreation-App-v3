@@ -1,0 +1,49 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --font: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", "Fira Code", monospace;
+
+  --bg0: #0a0a0a;
+  --bg1: #111;
+  --bg2: #1a1a1a;
+  --bg3: #242424;
+  --bgh: #2a2a2a;
+
+  --b:  #2e2e2e;
+  --bf: #444;
+
+  --t1: #f0f0f0;
+  --t2: #888;
+  --t3: #555;
+
+  --accent:     #6c63ff;
+  --accent-dim: rgba(108,99,255,.15);
+  --accent-b:   rgba(108,99,255,.4);
+
+  --ok:     #3ecf8e;
+  --ok-dim: rgba(62,207,142,.12);
+  --err:    #f87171;
+  --err-dim:rgba(248,113,113,.12);
+  --warn:   #fbbf24;
+
+  --r-sm: 6px; --r-md: 10px; --r-lg: 14px;
+}
+
+body { font-family: var(--font); background: var(--bg0); color: var(--t1); min-height: 100vh; -webkit-font-smoothing: antialiased; }
+
+input, select {
+  background: var(--bg2); border: 1px solid var(--b); border-radius: var(--r-sm);
+  color: var(--t1); font-family: var(--font); font-size: 13px;
+  outline: none; padding: 8px 12px; transition: border-color .15s; width: 100%;
+}
+input:focus, select:focus { border-color: var(--bf); }
+select option { background: var(--bg2); }
+button { cursor: pointer; font-family: var(--font); }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-thumb { background: var(--b); border-radius: 3px; }
+
+@keyframes spin    { to { transform: rotate(360deg); } }
+@keyframes fadeIn  { from { opacity:0; transform:translateY(5px); } to { opacity:1; transform:none; } }
+@keyframes pulse   { 0%,100%{opacity:1} 50%{opacity:.4} }
